@@ -1,0 +1,9 @@
+{
+  "InputImageFormats": ["png", "jpg", "jpeg", "gif", "bmp", "tiff", "tif"],
+  "ImageQuality": 90,
+  "InputVideoFormats": ["mp4", "mov", "m4v", "avi", "webm"],
+  "VideoQuality": 20,
+  "KeepAudio": false,
+  "KeepMetadata": false,
+  "IdealSize": null
+}

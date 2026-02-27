@@ -1,0 +1,11 @@
+[project]
+name = "resource-converter"
+version = "0.1.0"
+description = "Recursively convert images to WebP and videos to MP4 from originals/ folders using ImageMagick, ffmpeg, and stack-based settings.json."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "rich>=13.0.0",
+]
+
+[tool.uv]
