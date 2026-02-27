@@ -1,4 +1,4 @@
-# Resource converter
+# Assets converter
 
 Recursively finds `originals` folders and converts **images** to WebP via ImageMagick and **videos** to MP4 via ffmpeg. Settings are stacked from `settings.json` (base next to the script; overrides per path).
 
